@@ -1,0 +1,19 @@
+# Disable real-time protection
+Set-MpPreference -DisableRealtimeMonitoring $true
+Set-MpPreference -DisableBehaviorMonitoring $true
+Set-MpPreference -DisableIOAVProtection $true
+Set-MpPreference -DisableScriptScanning $true
+Set-MpPreference -DisableArchiveScanning $true
+Set-MpPreference -DisableEmailScanning $true
+Set-MpPreference -DisableRemovableDriveScanning $true
+Set-MpPreference -DisableScanningNetworkFiles $true
+Set-MpPreference -DisableBlockAtFirstSeen $true
+Set-MpPreference -DisableCatchupFullScan $true
+Set-MpPreference -DisableCatchupQuickScan $true
+Set-MpPreference -DisableIntrusionPreventionSystem $true
+Set-MpPreference -MAPSReporting 0
+Set-MpPreference -SubmitSamplesConsent 2
+Set-MpPreference -PUAProtection 0
+Set-MpPreference -EnableNetworkProtection 0
+Set-MpPreference -EnableControlledFolderAccess 0
+Set-MpPreference -ScanScheduleDay 8
